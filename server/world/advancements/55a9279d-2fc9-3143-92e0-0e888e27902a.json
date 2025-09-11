@@ -1,0 +1,47 @@
+{
+  "minecraft:adventure/sleep_in_bed": {
+    "criteria": {
+      "slept_in_bed": "2025-09-03 14:31:56 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/spruce_planks": {
+    "criteria": {
+      "has_log": "2025-09-03 14:58:20 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/redstone/repeater": {
+    "criteria": {
+      "has_redstone_torch": "2025-09-03 14:43:45 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/food/cake": {
+    "criteria": {
+      "has_egg": "2025-09-03 14:32:00 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/misc/gold_ingot_from_block": {
+    "criteria": {
+      "has_gold_block": "2025-09-03 14:43:39 +0000"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "ice_flats": "2025-09-03 14:56:33 +0000",
+      "forest": "2025-09-03 14:50:00 +0000",
+      "swampland": "2025-09-03 14:49:26 +0000",
+      "extreme_hills_with_trees": "2025-09-03 14:49:12 +0000",
+      "forest_hills": "2025-09-03 14:24:31 +0000",
+      "plains": "2025-09-03 14:51:12 +0000",
+      "ice_mountains": "2025-09-03 14:56:52 +0000",
+      "extreme_hills": "2025-09-03 14:33:04 +0000",
+      "roofed_forest": "2025-09-03 14:51:01 +0000",
+      "river": "2025-09-03 14:47:43 +0000"
+    },
+    "done": false
+  }
+}

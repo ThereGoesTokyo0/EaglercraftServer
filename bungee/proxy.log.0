@@ -1,0 +1,1100 @@
+15:10:07 [INFO] Using mbed TLS based native cipher.
+15:10:07 [INFO] Using zlib based native compressor.
+15:10:07 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+15:10:07 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+15:10:07 [INFO] Epoll is working, utilising it!
+15:10:07 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+15:10:07 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+15:10:07 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+15:10:07 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+15:10:07 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+15:10:07 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+15:10:07 [INFO] Attempting to update plugin from ModuleVersion(build=511, git=dca72c2) to ModuleVersion(build=1889, git=7340f1a)
+15:10:07 [INFO] Attempting to Jenkins download module cmd_alert v1889
+15:10:08 [INFO] Download complete
+15:10:08 [INFO] Attempting to update plugin from ModuleVersion(build=511, git=dca72c2) to ModuleVersion(build=1889, git=7340f1a)
+15:10:08 [INFO] Attempting to Jenkins download module cmd_find v1889
+15:10:08 [INFO] Download complete
+15:10:08 [INFO] Attempting to update plugin from ModuleVersion(build=511, git=dca72c2) to ModuleVersion(build=1889, git=7340f1a)
+15:10:08 [INFO] Attempting to Jenkins download module cmd_list v1889
+15:10:08 [INFO] Download complete
+15:10:08 [INFO] Attempting to update plugin from ModuleVersion(build=511, git=dca72c2) to ModuleVersion(build=1889, git=7340f1a)
+15:10:08 [INFO] Attempting to Jenkins download module cmd_send v1889
+15:10:08 [INFO] Download complete
+15:10:08 [INFO] Attempting to update plugin from ModuleVersion(build=511, git=dca72c2) to ModuleVersion(build=1889, git=7340f1a)
+15:10:08 [INFO] Attempting to Jenkins download module cmd_server v1889
+15:10:09 [INFO] Download complete
+15:10:09 [INFO] Attempting to update plugin from ModuleVersion(build=511, git=dca72c2) to ModuleVersion(build=1889, git=7340f1a)
+15:10:09 [INFO] Attempting to Jenkins download module reconnect_yaml v1889
+15:10:09 [INFO] Download complete
+15:10:09 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+15:10:09 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+15:10:09 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+15:10:09 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+15:10:09 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+15:10:09 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+15:10:09 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+15:10:09 [WARNING] :>  
+15:10:09 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+15:10:09 [WARNING] :>  
+15:10:09 [WARNING] :>  This plugin wasn't tested to be 'working'
+15:10:09 [WARNING] :>  with ANY version of BungeeCord (and forks)
+15:10:09 [WARNING] :>  apart from the versions listed below:
+15:10:09 [WARNING] :>  
+15:10:09 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+15:10:09 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+15:10:09 [WARNING] :>  
+15:10:09 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+15:10:09 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+15:10:09 [WARNING] :>  
+15:10:09 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+15:10:09 [WARNING] :>  
+15:10:09 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+15:10:09 [WARNING] :>  
+15:10:09 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+15:10:09 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+15:10:10 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+15:10:11 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+15:10:11 [WARNING] Forced host server pvp is not defined
+15:10:11 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+15:10:11 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+15:10:11 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+15:10:11 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+15:10:11 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+15:10:11 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+15:10:11 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+15:10:11 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+15:10:11 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+15:10:11 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+15:10:11 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+15:10:11 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+15:10:11 [INFO] Listening on /127.0.0.1:25577
+15:10:11 [SEVERE] [EaglercraftXBungee] Failed to download certificate: https://eaglercraft.com/backup.cert
+15:10:11 [SEVERE] [EaglercraftXBungee] Reason: java.io.IOException: Response code was 404
+15:10:11 [INFO] [EaglercraftXBungee] Downloading new certificate: https://deev.is/eagler/backup.cert
+15:10:11 [INFO] [EaglercraftXBungee] Loaded certificate: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.6a314f63448f669bee13950455200751edda2564.cert
+15:10:11 [INFO] [EaglercraftXBungee] Loaded certificate: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+15:28:29 [SEVERE] [/127.0.0.1:46022] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:28:35 [SEVERE] [/127.0.0.1:54502] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:28:41 [SEVERE] [/127.0.0.1:54514] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:28:47 [SEVERE] [/127.0.0.1:53134] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:28:53 [SEVERE] [/127.0.0.1:53144] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:28:59 [SEVERE] [/127.0.0.1:58192] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:29:05 [SEVERE] [/127.0.0.1:47092] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:29:11 [SEVERE] [/127.0.0.1:47096] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:29:17 [SEVERE] [/127.0.0.1:58712] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:29:23 [SEVERE] [/127.0.0.1:58722] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:29:29 [SEVERE] [/127.0.0.1:49316] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:29:35 [SEVERE] [/127.0.0.1:39730] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:29:41 [SEVERE] [/127.0.0.1:39740] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:29:47 [SEVERE] [/127.0.0.1:50416] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:29:53 [SEVERE] [/127.0.0.1:50428] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:29:59 [SEVERE] [/127.0.0.1:55212] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:30:05 [SEVERE] [/127.0.0.1:50110] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:30:11 [SEVERE] [/127.0.0.1:50116] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:30:17 [SEVERE] [/127.0.0.1:54978] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:30:23 [SEVERE] [/127.0.0.1:54986] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:30:29 [SEVERE] [/127.0.0.1:44978] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:30:35 [SEVERE] [/127.0.0.1:44266] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:30:41 [SEVERE] [/127.0.0.1:44270] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:30:47 [SEVERE] [/127.0.0.1:53502] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:30:53 [SEVERE] [/127.0.0.1:53516] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:30:59 [SEVERE] [/127.0.0.1:52342] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:31:05 [SEVERE] [/127.0.0.1:35832] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:31:12 [SEVERE] [/127.0.0.1:35836] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:31:18 [SEVERE] [/127.0.0.1:60868] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:31:24 [SEVERE] [/127.0.0.1:56518] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:31:30 [SEVERE] [/127.0.0.1:56520] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:31:36 [SEVERE] [/127.0.0.1:44258] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:31:42 [SEVERE] [/127.0.0.1:44260] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:31:48 [SEVERE] [/127.0.0.1:40364] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:31:54 [SEVERE] [/127.0.0.1:57646] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:32:00 [SEVERE] [/127.0.0.1:57648] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:32:06 [SEVERE] [/127.0.0.1:35436] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:32:12 [SEVERE] [/127.0.0.1:35442] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:32:18 [SEVERE] [/127.0.0.1:35888] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:32:24 [SEVERE] [/127.0.0.1:56946] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:32:30 [SEVERE] [/127.0.0.1:56948] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:32:36 [SEVERE] [/127.0.0.1:46950] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:32:42 [SEVERE] [/127.0.0.1:46956] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:32:48 [SEVERE] [/127.0.0.1:58148] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:32:54 [SEVERE] [/127.0.0.1:58720] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:33:00 [SEVERE] [/127.0.0.1:58728] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:33:06 [SEVERE] [/127.0.0.1:39656] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:33:12 [SEVERE] [/127.0.0.1:39664] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:33:18 [SEVERE] [/127.0.0.1:38704] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:33:24 [SEVERE] [/127.0.0.1:46432] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:33:30 [SEVERE] [/127.0.0.1:46448] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:33:36 [SEVERE] [/127.0.0.1:45094] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:33:42 [SEVERE] [/127.0.0.1:45098] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:33:48 [SEVERE] [/127.0.0.1:36232] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:33:54 [SEVERE] [/127.0.0.1:58056] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:34:00 [SEVERE] [/127.0.0.1:58068] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:34:06 [SEVERE] [/127.0.0.1:54894] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:34:12 [SEVERE] [/127.0.0.1:54896] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:34:18 [SEVERE] [/127.0.0.1:49902] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:34:24 [SEVERE] [/127.0.0.1:55450] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:34:30 [SEVERE] [/127.0.0.1:55456] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:34:36 [SEVERE] [/127.0.0.1:40184] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:34:42 [SEVERE] [/127.0.0.1:40188] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:34:48 [SEVERE] [/127.0.0.1:49410] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:34:54 [SEVERE] [/127.0.0.1:43198] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:35:00 [SEVERE] [/127.0.0.1:43208] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:35:06 [SEVERE] [/127.0.0.1:60866] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:35:12 [SEVERE] [/127.0.0.1:60870] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:35:18 [SEVERE] [/127.0.0.1:41920] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:35:24 [SEVERE] [/127.0.0.1:57038] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:35:30 [SEVERE] [/127.0.0.1:57052] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:35:36 [SEVERE] [/127.0.0.1:41306] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:35:42 [SEVERE] [/127.0.0.1:41308] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:35:48 [SEVERE] [/127.0.0.1:36460] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:35:54 [SEVERE] [/127.0.0.1:48518] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:36:00 [SEVERE] [/127.0.0.1:48520] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:36:05 [SEVERE] [/127.0.0.1:60376] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:36:10 [SEVERE] [/127.0.0.1:60380] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:36:16 [SEVERE] [/127.0.0.1:41644] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:36:22 [SEVERE] [/127.0.0.1:41660] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:36:28 [SEVERE] [/127.0.0.1:53734] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:36:34 [SEVERE] [/127.0.0.1:35546] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:36:40 [SEVERE] [/127.0.0.1:35550] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:36:46 [SEVERE] [/127.0.0.1:49540] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:36:52 [SEVERE] [/127.0.0.1:49548] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:36:58 [SEVERE] [/127.0.0.1:35814] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:37:04 [SEVERE] [/127.0.0.1:42448] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:37:10 [SEVERE] [/127.0.0.1:42450] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:37:15 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+15:37:16 [SEVERE] [/127.0.0.1:56252] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:37:19 [INFO] [EaglercraftXBungee] [/192.168.29.11:57610]: Connected via websocket
+15:37:19 [INFO] [EaglercraftXBungee] [/192.168.29.11:57610]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+15:37:19 [INFO] [EaglercraftXBungee] [/192.168.29.11:57610]: Logged in as 'MrMoon'
+15:37:19 [INFO] [MrMoon] -> UpstreamBridge has connected
+15:37:19 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+15:37:22 [SEVERE] [/127.0.0.1:56260] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:37:28 [SEVERE] [/127.0.0.1:50640] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:37:34 [SEVERE] [/127.0.0.1:38324] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:37:40 [SEVERE] [/127.0.0.1:38340] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:37:46 [SEVERE] [/127.0.0.1:40158] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:37:52 [SEVERE] [/127.0.0.1:40160] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:37:58 [SEVERE] [/127.0.0.1:37872] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:38:04 [SEVERE] [/127.0.0.1:54530] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:38:10 [SEVERE] [/127.0.0.1:54538] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:38:16 [SEVERE] [/127.0.0.1:36736] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:38:22 [SEVERE] [/127.0.0.1:36752] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:38:28 [SEVERE] [/127.0.0.1:58426] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:38:34 [SEVERE] [/127.0.0.1:47904] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:38:40 [SEVERE] [/127.0.0.1:47906] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:38:46 [SEVERE] [/127.0.0.1:47914] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:38:52 [SEVERE] [/127.0.0.1:47916] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:38:59 [SEVERE] [/127.0.0.1:44028] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:39:05 [SEVERE] [/127.0.0.1:32876] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:39:06 [INFO] [EaglercraftXBungee] [/192.168.102.201:53936]: Connected via websocket
+15:39:06 [INFO] [EaglercraftXBungee] [/192.168.102.201:53936]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+15:39:06 [INFO] [EaglercraftXBungee] [/192.168.102.201:53936]: Logged in as 'Tsmite_Glog'
+15:39:06 [INFO] [Tsmite_Glog] -> UpstreamBridge has connected
+15:39:06 [INFO] [Tsmite_Glog] <-> ServerConnector [lobby] has connected
+15:39:12 [SEVERE] [/127.0.0.1:32886] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:39:18 [SEVERE] [/127.0.0.1:44562] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:39:24 [SEVERE] [/127.0.0.1:42324] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:39:30 [SEVERE] [/127.0.0.1:42330] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:39:36 [SEVERE] [/127.0.0.1:45118] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:39:42 [SEVERE] [/127.0.0.1:45130] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:39:48 [SEVERE] [/127.0.0.1:51946] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:39:54 [SEVERE] [/127.0.0.1:42176] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:40:00 [SEVERE] [/127.0.0.1:42186] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:40:06 [SEVERE] [/127.0.0.1:60144] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:40:12 [SEVERE] [/127.0.0.1:60146] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:40:18 [SEVERE] [/127.0.0.1:57318] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:40:24 [SEVERE] [/127.0.0.1:35500] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:40:32 [SEVERE] [/127.0.0.1:35514] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:40:38 [SEVERE] [/127.0.0.1:47624] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:40:43 [SEVERE] [/127.0.0.1:47640] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+15:41:45 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:41:45 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+15:41:50 [INFO] [Tsmite_Glog] -> UpstreamBridge has disconnected
+15:41:50 [INFO] [Tsmite_Glog] <-> DownstreamBridge <-> [lobby] has disconnected
+16:11:12 [INFO] Closing listener [id: 0x7666af6b, L:/127.0.0.1:25577]
+16:11:12 [INFO] Closing pending connections
+16:11:12 [INFO] Disconnecting 0 connections
+16:11:13 [INFO] Disabling plugins
+16:11:13 [INFO] [EaglercraftXBungee] Eaglercraft listener closed: /0.0.0.0:8081
+16:11:13 [INFO] [EaglercraftXBungee] Successfully disconnected from database 'jdbc:sqlite:eaglercraft_skins_cache.db'
+16:11:13 [INFO] [EaglercraftXBungee] Stopping skin cache HTTP client...
+16:11:13 [INFO] Closing IO threads
+16:11:15 [INFO] Thank you and goodbye
+19:18:40 [INFO] Using mbed TLS based native cipher.
+19:18:40 [INFO] Using zlib based native compressor.
+19:18:40 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+19:18:40 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+19:18:40 [INFO] Epoll is working, utilising it!
+19:18:40 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+19:18:40 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+19:18:40 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+19:18:40 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+19:18:40 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+19:18:40 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+19:18:40 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:18:40 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:18:40 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:18:40 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:18:40 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:18:40 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:18:40 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+19:18:40 [WARNING] :>  
+19:18:40 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+19:18:40 [WARNING] :>  
+19:18:40 [WARNING] :>  This plugin wasn't tested to be 'working'
+19:18:40 [WARNING] :>  with ANY version of BungeeCord (and forks)
+19:18:40 [WARNING] :>  apart from the versions listed below:
+19:18:40 [WARNING] :>  
+19:18:40 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+19:18:40 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+19:18:40 [WARNING] :>  
+19:18:40 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+19:18:40 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+19:18:40 [WARNING] :>  
+19:18:40 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+19:18:40 [WARNING] :>  
+19:18:40 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+19:18:40 [WARNING] :>  
+19:18:40 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+19:18:40 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+19:18:41 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+19:18:41 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+19:18:41 [WARNING] Forced host server pvp is not defined
+19:18:41 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+19:18:41 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:18:41 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:18:41 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:18:41 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:18:41 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:18:41 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:18:41 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+19:18:41 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+19:18:41 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+19:18:41 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+19:18:41 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+19:18:41 [INFO] Listening on /127.0.0.1:25577
+19:18:41 [SEVERE] [EaglercraftXBungee] Failed to download certificate: https://eaglercraft.com/backup.cert
+19:18:41 [SEVERE] [EaglercraftXBungee] Reason: java.io.IOException: Response code was 404
+19:18:41 [INFO] [EaglercraftXBungee] Loaded certificate: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+19:18:41 [INFO] [EaglercraftXBungee] Loaded certificate: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.6a314f63448f669bee13950455200751edda2564.cert
+19:22:09 [SEVERE] [/127.0.0.1:54438] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:22:12 [SEVERE] [/127.0.0.1:54442] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:22:18 [SEVERE] [/127.0.0.1:54448] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:22:24 [SEVERE] [/127.0.0.1:40072] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:22:29 [SEVERE] [/127.0.0.1:33286] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:22:35 [SEVERE] [/127.0.0.1:33290] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:22:41 [SEVERE] [/127.0.0.1:47458] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:22:47 [SEVERE] [/127.0.0.1:47460] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:22:53 [SEVERE] [/127.0.0.1:55202] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:22:59 [SEVERE] [/127.0.0.1:41714] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:23:05 [SEVERE] [/127.0.0.1:41722] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:23:09 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+19:23:10 [INFO] [EaglercraftXBungee] [/192.168.29.11:56486]: Connected via websocket
+19:23:10 [INFO] [EaglercraftXBungee] [/192.168.29.11:56486]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+19:23:11 [INFO] [EaglercraftXBungee] [/192.168.29.11:56486]: Logged in as 'MrMoon'
+19:23:11 [INFO] [MrMoon] -> UpstreamBridge has connected
+19:23:11 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+19:23:11 [SEVERE] [/127.0.0.1:37468] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:23:17 [SEVERE] [/127.0.0.1:37478] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:23:23 [SEVERE] [/127.0.0.1:52262] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:23:29 [SEVERE] [/127.0.0.1:45178] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:23:35 [SEVERE] [/127.0.0.1:45184] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:23:41 [SEVERE] [/127.0.0.1:58784] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:23:48 [SEVERE] [/127.0.0.1:58786] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:23:54 [SEVERE] [/127.0.0.1:33384] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:24:00 [SEVERE] [/127.0.0.1:50778] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:24:06 [SEVERE] [/127.0.0.1:50782] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:24:12 [SEVERE] [/127.0.0.1:46004] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:24:18 [SEVERE] [/127.0.0.1:46018] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:24:24 [SEVERE] [/127.0.0.1:43362] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:24:30 [SEVERE] [/127.0.0.1:39560] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:24:36 [SEVERE] [/127.0.0.1:39564] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:24:42 [SEVERE] [/127.0.0.1:42928] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:24:48 [SEVERE] [/127.0.0.1:42938] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:24:49 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+19:24:49 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+19:24:51 [INFO] Closing listener [id: 0x0dd75a71, L:/127.0.0.1:25577]
+19:24:51 [INFO] Closing pending connections
+19:24:51 [INFO] Disconnecting 0 connections
+19:24:51 [INFO] Disabling plugins
+19:24:51 [INFO] [EaglercraftXBungee] Eaglercraft listener closed: /0.0.0.0:8081
+19:24:51 [INFO] [EaglercraftXBungee] Successfully disconnected from database 'jdbc:sqlite:eaglercraft_skins_cache.db'
+19:24:51 [INFO] [EaglercraftXBungee] Stopping skin cache HTTP client...
+19:24:51 [INFO] Closing IO threads
+19:30:00 [INFO] Using mbed TLS based native cipher.
+19:30:00 [INFO] Using zlib based native compressor.
+19:30:00 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+19:30:00 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+19:30:00 [INFO] Epoll is working, utilising it!
+19:30:00 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+19:30:00 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+19:30:00 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+19:30:00 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+19:30:00 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+19:30:00 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+19:30:00 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:30:00 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:30:00 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:30:00 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:30:00 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:30:00 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:30:00 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+19:30:00 [WARNING] :>  
+19:30:00 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+19:30:00 [WARNING] :>  
+19:30:00 [WARNING] :>  This plugin wasn't tested to be 'working'
+19:30:00 [WARNING] :>  with ANY version of BungeeCord (and forks)
+19:30:00 [WARNING] :>  apart from the versions listed below:
+19:30:00 [WARNING] :>  
+19:30:00 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+19:30:00 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+19:30:00 [WARNING] :>  
+19:30:00 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+19:30:00 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+19:30:00 [WARNING] :>  
+19:30:00 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+19:30:00 [WARNING] :>  
+19:30:00 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+19:30:00 [WARNING] :>  
+19:30:00 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+19:30:00 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+19:30:01 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+19:30:01 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+19:30:01 [WARNING] Forced host server pvp is not defined
+19:30:01 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+19:30:01 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:30:01 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:30:01 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:30:01 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:30:01 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:30:01 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+19:30:01 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+19:30:01 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+19:30:01 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+19:30:01 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+19:30:01 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+19:30:01 [INFO] Listening on /127.0.0.1:25577
+19:30:01 [SEVERE] [EaglercraftXBungee] Failed to download certificate: https://eaglercraft.com/backup.cert
+19:30:01 [SEVERE] [EaglercraftXBungee] Reason: java.io.IOException: Response code was 404
+19:30:01 [INFO] [EaglercraftXBungee] Loaded certificate: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+19:30:01 [INFO] [EaglercraftXBungee] Loaded certificate: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.6a314f63448f669bee13950455200751edda2564.cert
+19:30:06 [SEVERE] [/127.0.0.1:46918] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:30:12 [SEVERE] [/127.0.0.1:59454] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:30:18 [SEVERE] [/127.0.0.1:59468] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:30:24 [SEVERE] [/127.0.0.1:38094] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:30:30 [SEVERE] [/127.0.0.1:51034] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:30:36 [SEVERE] [/127.0.0.1:51038] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:30:42 [SEVERE] [/127.0.0.1:54840] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:30:48 [SEVERE] [/127.0.0.1:54856] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:30:54 [SEVERE] [/127.0.0.1:58970] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:30:56 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+19:30:58 [INFO] [EaglercraftXBungee] [/192.168.102.201:43930]: Connected via websocket
+19:30:58 [INFO] [EaglercraftXBungee] [/192.168.102.201:43930]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+19:30:58 [INFO] [EaglercraftXBungee] [/192.168.102.201:43930]: Logged in as 'MrMoon'
+19:30:58 [INFO] [MrMoon] -> UpstreamBridge has connected
+19:30:58 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+19:31:00 [SEVERE] [/127.0.0.1:45358] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:31:06 [SEVERE] [/127.0.0.1:45370] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:31:12 [SEVERE] [/127.0.0.1:40932] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:31:18 [SEVERE] [/127.0.0.1:40938] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:31:24 [SEVERE] [/127.0.0.1:42548] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:31:30 [SEVERE] [/127.0.0.1:45954] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:31:36 [SEVERE] [/127.0.0.1:45958] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:31:42 [SEVERE] [/127.0.0.1:59206] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:31:48 [SEVERE] [/127.0.0.1:59210] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:31:54 [SEVERE] [/127.0.0.1:53002] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:32:00 [SEVERE] [/127.0.0.1:34454] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:32:06 [SEVERE] [/127.0.0.1:34460] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:32:12 [SEVERE] [/127.0.0.1:56572] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:32:18 [SEVERE] [/127.0.0.1:56588] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:32:24 [SEVERE] [/127.0.0.1:52974] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:32:30 [SEVERE] [/127.0.0.1:47466] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:32:36 [SEVERE] [/127.0.0.1:47478] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:32:42 [SEVERE] [/127.0.0.1:33052] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:32:49 [SEVERE] [/127.0.0.1:57270] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:32:55 [SEVERE] [/127.0.0.1:57284] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:33:01 [SEVERE] [/127.0.0.1:60020] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:33:07 [SEVERE] [/127.0.0.1:60028] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:33:13 [SEVERE] [/127.0.0.1:59940] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:33:19 [SEVERE] [/127.0.0.1:47190] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:33:25 [SEVERE] [/127.0.0.1:47204] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:33:31 [SEVERE] [/127.0.0.1:56064] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:33:38 [SEVERE] [/127.0.0.1:56074] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:33:44 [SEVERE] [/127.0.0.1:54408] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:33:50 [SEVERE] [/127.0.0.1:56792] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:33:56 [SEVERE] [/127.0.0.1:56796] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:34:02 [SEVERE] [/127.0.0.1:55568] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:34:08 [SEVERE] [/127.0.0.1:55576] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:34:14 [SEVERE] [/127.0.0.1:47480] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:34:20 [SEVERE] [/127.0.0.1:48664] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:34:25 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+19:34:25 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+19:34:26 [SEVERE] [/127.0.0.1:48666] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:34:32 [SEVERE] [/127.0.0.1:55132] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:34:36 [INFO] [EaglercraftXBungee] [/192.168.29.11:49010]: Connected via websocket
+19:34:36 [INFO] [EaglercraftXBungee] [/192.168.29.11:49010]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+19:34:36 [INFO] [EaglercraftXBungee] [/192.168.29.11:49010]: Logged in as 'MrMoon'
+19:34:36 [INFO] [MrMoon] -> UpstreamBridge has connected
+19:34:36 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+19:34:38 [SEVERE] [/127.0.0.1:55134] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:34:44 [SEVERE] [/127.0.0.1:41902] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:34:50 [SEVERE] [/127.0.0.1:36506] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+19:34:51 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+19:34:51 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+19:34:56 [SEVERE] [/127.0.0.1:36516] <-> InitialHandler - encountered exception: net.md_5.bungee.util.QuietException: Unexpected packet received during login process! 4554202f20485454502f312e310d0a48
+20:03:09 [INFO] Closing listener [id: 0x6d721879, L:/127.0.0.1:25577]
+20:03:09 [INFO] Closing pending connections
+20:03:09 [INFO] Disconnecting 0 connections
+20:03:10 [INFO] Disabling plugins
+20:03:10 [INFO] [EaglercraftXBungee] Eaglercraft listener closed: /0.0.0.0:8081
+20:03:10 [INFO] [EaglercraftXBungee] Successfully disconnected from database 'jdbc:sqlite:eaglercraft_skins_cache.db'
+20:03:10 [INFO] [EaglercraftXBungee] Stopping skin cache HTTP client...
+20:03:10 [INFO] Closing IO threads
+14:15:47 [INFO] Using mbed TLS based native cipher.
+14:15:47 [INFO] Using zlib based native compressor.
+14:15:47 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+14:15:47 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+14:15:47 [INFO] Epoll is working, utilising it!
+14:15:47 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+14:15:47 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+14:15:47 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+14:15:47 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+14:15:47 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+14:15:47 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+14:15:47 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:15:47 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:15:47 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:15:47 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:15:47 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:15:47 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:15:47 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+14:15:47 [WARNING] :>  
+14:15:47 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+14:15:47 [WARNING] :>  
+14:15:47 [WARNING] :>  This plugin wasn't tested to be 'working'
+14:15:47 [WARNING] :>  with ANY version of BungeeCord (and forks)
+14:15:47 [WARNING] :>  apart from the versions listed below:
+14:15:47 [WARNING] :>  
+14:15:47 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+14:15:47 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+14:15:47 [WARNING] :>  
+14:15:47 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+14:15:47 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+14:15:47 [WARNING] :>  
+14:15:47 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+14:15:47 [WARNING] :>  
+14:15:47 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+14:15:47 [WARNING] :>  
+14:15:47 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+14:15:47 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+14:15:48 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+14:15:48 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+14:15:48 [WARNING] Forced host server pvp is not defined
+14:15:48 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+14:15:48 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:15:48 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:15:48 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:15:48 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:15:48 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:15:48 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:15:48 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+14:15:48 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+14:15:48 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+14:15:48 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+14:15:48 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+14:15:48 [INFO] Listening on /127.0.0.1:25577
+14:15:48 [INFO] [EaglercraftXBungee] Loaded certificate: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+14:15:48 [INFO] [EaglercraftXBungee] Loaded certificate: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.6a314f63448f669bee13950455200751edda2564.cert
+14:16:38 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+14:16:43 [INFO] [EaglercraftXBungee] [/192.168.102.201:44060]: Connected via websocket
+14:16:43 [INFO] [EaglercraftXBungee] [/192.168.102.201:44060]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:16:43 [INFO] [EaglercraftXBungee] [/192.168.102.201:44060]: Logged in as 'MrMoon'
+14:16:43 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:16:43 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:24:30 [INFO] [EaglercraftXBungee] [/192.168.102.201:57808]: Connected via websocket
+14:24:30 [INFO] [EaglercraftXBungee] [/192.168.102.201:57808]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:24:30 [INFO] [EaglercraftXBungee] [/192.168.102.201:57808]: Logged in as 'EpicTsmite_Glog'
+14:24:30 [INFO] [EpicTsmite_Glog] -> UpstreamBridge has connected
+14:24:30 [INFO] [EpicTsmite_Glog] <-> ServerConnector [lobby] has connected
+14:36:13 [INFO] [EpicTsmite_Glog] -> UpstreamBridge has disconnected
+14:36:13 [INFO] [EpicTsmite_Glog] <-> DownstreamBridge <-> [lobby] has disconnected
+14:38:04 [INFO] [MrMoon] disconnected with: §fTimed out
+14:38:04 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+14:38:04 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+14:40:09 [INFO] [EaglercraftXBungee] [/192.168.29.11:40166]: Connected via websocket
+14:40:09 [INFO] [EaglercraftXBungee] [/192.168.29.11:40166]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:40:09 [INFO] [EaglercraftXBungee] [/192.168.29.11:40166]: Logged in as 'MrMoon'
+14:40:09 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:40:09 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:42:08 [INFO] [EaglercraftXBungee] [/192.168.29.11:46826]: Connected via websocket
+14:42:08 [INFO] [EaglercraftXBungee] [/192.168.29.11:46826]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:42:08 [INFO] [EaglercraftXBungee] [/192.168.29.11:46826]: Logged in as 'EpicTsmite_Glog'
+14:42:08 [INFO] [EpicTsmite_Glog] -> UpstreamBridge has connected
+14:42:08 [INFO] [EpicTsmite_Glog] <-> ServerConnector [lobby] has connected
+15:10:30 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:10:30 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+15:10:36 [INFO] [EpicTsmite_Glog] -> UpstreamBridge has disconnected
+15:10:36 [INFO] [EpicTsmite_Glog] <-> DownstreamBridge <-> [lobby] has disconnected
+15:15:48 [WARNING] [EaglercraftXBungee] Deleting stale certificate: $dl.6a314f63448f669bee13950455200751edda2564.cert
+15:15:48 [WARNING] [EaglercraftXBungee] Certificate was deleted: $dl.6a314f63448f669bee13950455200751edda2564.cert
+15:25:33 [INFO] Closing listener [id: 0x0074bca6, L:/127.0.0.1:25577]
+15:25:33 [INFO] Closing pending connections
+15:25:33 [INFO] Disconnecting 0 connections
+15:25:33 [INFO] Disabling plugins
+15:25:33 [INFO] [EaglercraftXBungee] Eaglercraft listener closed: /0.0.0.0:8081
+15:25:33 [INFO] [EaglercraftXBungee] Successfully disconnected from database 'jdbc:sqlite:eaglercraft_skins_cache.db'
+15:25:33 [INFO] [EaglercraftXBungee] Stopping skin cache HTTP client...
+15:25:33 [INFO] Closing IO threads
+14:42:07 [INFO] Using mbed TLS based native cipher.
+14:42:07 [INFO] Using zlib based native compressor.
+14:42:07 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+14:42:07 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+14:42:07 [INFO] Epoll is working, utilising it!
+14:42:07 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+14:42:07 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+14:42:07 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+14:42:07 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+14:42:07 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+14:42:07 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+14:42:07 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:42:07 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:42:07 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:42:07 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:42:07 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:42:07 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:42:07 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+14:42:07 [WARNING] :>  
+14:42:07 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+14:42:07 [WARNING] :>  
+14:42:07 [WARNING] :>  This plugin wasn't tested to be 'working'
+14:42:07 [WARNING] :>  with ANY version of BungeeCord (and forks)
+14:42:07 [WARNING] :>  apart from the versions listed below:
+14:42:07 [WARNING] :>  
+14:42:07 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+14:42:07 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+14:42:07 [WARNING] :>  
+14:42:07 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+14:42:07 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+14:42:07 [WARNING] :>  
+14:42:07 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+14:42:07 [WARNING] :>  
+14:42:07 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+14:42:07 [WARNING] :>  
+14:42:07 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+14:42:07 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+14:42:08 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+14:42:08 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+14:42:08 [WARNING] Forced host server pvp is not defined
+14:42:08 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+14:42:08 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:42:08 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:42:08 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:42:08 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:42:08 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:42:08 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:42:08 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+14:42:08 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+14:42:08 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+14:42:08 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+14:42:08 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+14:42:08 [INFO] Listening on /127.0.0.1:25577
+14:42:09 [INFO] [EaglercraftXBungee] Loaded certificate: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+14:43:05 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+14:43:06 [INFO] [EaglercraftXBungee] [/192.168.102.201:38138]: Connected via websocket
+14:43:06 [INFO] [EaglercraftXBungee] [/192.168.102.201:38138]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:43:06 [INFO] [EaglercraftXBungee] [/192.168.102.201:38138]: Logged in as 'MrMoon'
+14:43:06 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:43:06 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:44:25 [INFO] [EaglercraftXBungee] [/192.168.102.201:44318]: Connected via websocket
+14:44:25 [INFO] [EaglercraftXBungee] [/192.168.102.201:44318]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:44:25 [INFO] [EaglercraftXBungee] [/192.168.102.201:44318]: Logged in as 'EpicTismite_Glog'
+14:44:25 [INFO] [EpicTismite_Glog] -> UpstreamBridge has connected
+14:44:25 [INFO] [EpicTismite_Glog] <-> ServerConnector [lobby] has connected
+14:47:21 [INFO] [MrMoon] disconnected with: §fTimed out
+14:47:21 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+14:47:21 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+14:48:35 [INFO] [EaglercraftXBungee] [/192.168.237.74:43918]: Connected via websocket
+14:48:35 [INFO] [EaglercraftXBungee] [/192.168.237.74:43918]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:48:35 [INFO] [EaglercraftXBungee] [/192.168.237.74:43918]: Logged in as 'MrMoon'
+14:48:35 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:48:35 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+15:10:15 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:10:15 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+15:11:03 [INFO] [EpicTismite_Glog] -> UpstreamBridge has disconnected
+15:11:03 [INFO] [EpicTismite_Glog] <-> DownstreamBridge <-> [lobby] has disconnected
+15:39:40 [INFO] Closing listener [id: 0x2a435708, L:/127.0.0.1:25577]
+15:39:40 [INFO] Closing pending connections
+15:39:40 [INFO] Disconnecting 0 connections
+15:39:41 [INFO] Disabling plugins
+15:39:41 [INFO] [EaglercraftXBungee] Eaglercraft listener closed: /0.0.0.0:8081
+15:39:41 [INFO] [EaglercraftXBungee] Successfully disconnected from database 'jdbc:sqlite:eaglercraft_skins_cache.db'
+15:39:41 [INFO] [EaglercraftXBungee] Stopping skin cache HTTP client...
+15:39:41 [INFO] Closing IO threads
+14:13:15 [INFO] Using mbed TLS based native cipher.
+14:13:15 [INFO] Using zlib based native compressor.
+14:13:15 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+14:13:15 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+14:13:15 [INFO] Epoll is working, utilising it!
+14:13:15 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+14:13:15 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+14:13:15 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+14:13:15 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+14:13:15 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+14:13:15 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+14:13:15 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:13:15 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:13:15 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:13:15 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:13:15 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:13:15 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:13:15 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+14:13:15 [WARNING] :>  
+14:13:15 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+14:13:15 [WARNING] :>  
+14:13:15 [WARNING] :>  This plugin wasn't tested to be 'working'
+14:13:15 [WARNING] :>  with ANY version of BungeeCord (and forks)
+14:13:15 [WARNING] :>  apart from the versions listed below:
+14:13:15 [WARNING] :>  
+14:13:15 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+14:13:15 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+14:13:15 [WARNING] :>  
+14:13:15 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+14:13:15 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+14:13:15 [WARNING] :>  
+14:13:15 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+14:13:15 [WARNING] :>  
+14:13:15 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+14:13:15 [WARNING] :>  
+14:13:15 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+14:13:15 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+14:13:17 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+14:13:17 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+14:13:17 [WARNING] Forced host server pvp is not defined
+14:13:17 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+14:13:17 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:13:17 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:13:17 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:13:17 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:13:17 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:13:17 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:13:17 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+14:13:17 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+14:13:17 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+14:13:17 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+14:13:17 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+14:13:17 [INFO] Listening on /127.0.0.1:25577
+14:13:18 [INFO] [EaglercraftXBungee] Loaded certificate: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+14:14:07 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+14:14:07 [INFO] [EaglercraftXBungee] [/192.168.29.11:33314]: Connected via websocket
+14:14:07 [INFO] [EaglercraftXBungee] [/192.168.29.11:33314]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:14:08 [INFO] [EaglercraftXBungee] [/192.168.29.11:33314]: Logged in as 'MrMoon'
+14:14:08 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:14:08 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:14:24 [INFO] [EaglercraftXBungee] [/192.168.102.201:42748]: Connected via websocket
+14:14:24 [INFO] [EaglercraftXBungee] [/192.168.102.201:42748]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:14:24 [INFO] [EaglercraftXBungee] [/192.168.102.201:42748]: Logged in as 'EpicTismite_Glog'
+14:14:24 [INFO] [EpicTismite_Glog] -> UpstreamBridge has connected
+14:14:24 [INFO] [EpicTismite_Glog] <-> ServerConnector [lobby] has connected
+14:37:03 [INFO] [EpicTismite_Glog] -> UpstreamBridge has disconnected
+14:37:03 [INFO] [EpicTismite_Glog] <-> DownstreamBridge <-> [lobby] has disconnected
+14:37:06 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+14:37:06 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+14:39:39 [INFO] [EaglercraftXBungee] [/192.168.29.11:59786]: Connected via websocket
+14:39:39 [INFO] [EaglercraftXBungee] [/192.168.29.11:59786]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:39:39 [INFO] [EaglercraftXBungee] [/192.168.29.11:59786]: Logged in as 'MrMoon'
+14:39:39 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:39:39 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:40:48 [INFO] [MrMoon] disconnected with: §f§cProxy lost connection to server.
+14:40:48 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+14:40:48 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+14:41:03 [INFO] [EaglercraftXBungee] [/192.168.102.201:49608]: Connected via websocket
+14:41:03 [INFO] [EaglercraftXBungee] [/192.168.102.201:49608]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:41:03 [INFO] [EaglercraftXBungee] [/192.168.102.201:49608]: Logged in as 'EpicTismite_Glog'
+14:41:03 [INFO] [EpicTismite_Glog] -> UpstreamBridge has connected
+14:41:03 [INFO] [EpicTismite_Glog] <-> ServerConnector [lobby] has connected
+14:41:22 [INFO] [EaglercraftXBungee] [/192.168.102.201:45674]: Connected via websocket
+14:41:22 [INFO] [EaglercraftXBungee] [/192.168.102.201:45674]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:41:22 [INFO] [EaglercraftXBungee] [/192.168.102.201:45674]: Logged in as 'MrMoon'
+14:41:22 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:41:22 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:45:37 [INFO] [MrMoon] disconnected with: §f§cProxy lost connection to server.
+14:45:37 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+14:45:37 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+14:47:29 [INFO] [EaglercraftXBungee] [/192.168.237.74:46958]: Connected via websocket
+14:47:29 [INFO] [EaglercraftXBungee] [/192.168.237.74:46958]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:47:29 [INFO] [EaglercraftXBungee] [/192.168.237.74:46958]: Logged in as 'MrMoon'
+14:47:29 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:47:29 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:51:19 [INFO] [MrMoon] disconnected with: §f§cProxy lost connection to server.
+14:51:19 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+14:51:19 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+14:51:43 [INFO] [EaglercraftXBungee] [/192.168.29.11:38392]: Connected via websocket
+14:51:43 [INFO] [EaglercraftXBungee] [/192.168.29.11:38392]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:51:43 [INFO] [EaglercraftXBungee] [/192.168.29.11:38392]: Logged in as 'MrMoon'
+14:51:43 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:51:43 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:55:56 [INFO] [MrMoon] disconnected with: §f§cProxy lost connection to server.
+14:55:56 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+14:55:56 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+14:56:16 [INFO] [EaglercraftXBungee] [/192.168.237.74:59672]: Connected via websocket
+14:56:16 [INFO] [EaglercraftXBungee] [/192.168.237.74:59672]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:56:16 [INFO] [EaglercraftXBungee] [/192.168.237.74:59672]: Logged in as 'MrMoon'
+14:56:16 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:56:16 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:58:34 [INFO] [MrMoon] disconnected with: §f§cProxy lost connection to server.
+14:58:34 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+14:58:34 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+14:59:57 [INFO] [EaglercraftXBungee] [/192.168.102.201:52034]: Connected via websocket
+14:59:57 [INFO] [EaglercraftXBungee] [/192.168.102.201:52034]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:59:57 [INFO] [EaglercraftXBungee] [/192.168.102.201:52034]: Logged in as 'MrMoon'
+14:59:57 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:59:57 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+15:02:13 [INFO] [MrMoon] disconnected with: §f§cProxy lost connection to server.
+15:02:13 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+15:02:13 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:03:54 [INFO] [EaglercraftXBungee] [/192.168.237.74:58976]: Connected via websocket
+15:03:54 [INFO] [EaglercraftXBungee] [/192.168.237.74:58976]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+15:03:54 [INFO] [EaglercraftXBungee] [/192.168.237.74:58976]: Logged in as 'MrMoon'
+15:03:54 [INFO] [MrMoon] -> UpstreamBridge has connected
+15:03:54 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+15:05:02 [INFO] [MrMoon] disconnected with: §f§cProxy lost connection to server.
+15:05:02 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+15:05:02 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:05:06 [INFO] [EaglercraftXBungee] [/192.168.102.201:41038]: Connected via websocket
+15:05:06 [INFO] [EaglercraftXBungee] [/192.168.102.201:41038]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+15:05:06 [INFO] [EaglercraftXBungee] [/192.168.102.201:41038]: Logged in as 'MrMoon'
+15:05:06 [INFO] [MrMoon] -> UpstreamBridge has connected
+15:05:06 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+15:06:30 [INFO] [MrMoon] disconnected with: §f§cProxy lost connection to server.
+15:06:30 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+15:06:30 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:08:03 [INFO] [EaglercraftXBungee] [/192.168.102.201:34938]: Connected via websocket
+15:08:03 [INFO] [EaglercraftXBungee] [/192.168.102.201:34938]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+15:08:04 [INFO] [EaglercraftXBungee] [/192.168.102.201:34938]: Logged in as 'MrMoon'
+15:08:04 [INFO] [MrMoon] -> UpstreamBridge has connected
+15:08:04 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+15:09:29 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:09:29 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+15:09:43 [INFO] [EpicTismite_Glog] -> UpstreamBridge has disconnected
+15:09:43 [INFO] [EpicTismite_Glog] <-> DownstreamBridge <-> [lobby] has disconnected
+15:14:49 [INFO] Closing listener [id: 0xb1efb05b, L:/127.0.0.1:25577]
+15:14:49 [INFO] Closing pending connections
+15:14:49 [INFO] Disconnecting 0 connections
+15:14:50 [INFO] Disabling plugins
+15:14:50 [INFO] [EaglercraftXBungee] Eaglercraft listener closed: /0.0.0.0:8081
+15:14:50 [INFO] [EaglercraftXBungee] Successfully disconnected from database 'jdbc:sqlite:eaglercraft_skins_cache.db'
+15:14:50 [INFO] [EaglercraftXBungee] Stopping skin cache HTTP client...
+15:14:50 [INFO] Closing IO threads
+15:14:52 [INFO] Thank you and goodbye
+14:43:15 [INFO] Using mbed TLS based native cipher.
+14:43:15 [INFO] Using zlib based native compressor.
+14:43:15 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+14:43:15 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+14:43:15 [INFO] Epoll is working, utilising it!
+14:43:15 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+14:43:15 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+14:43:15 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+14:43:15 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+14:43:15 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+14:43:15 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+14:43:15 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:43:15 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:43:15 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:43:15 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:43:15 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:43:15 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:43:15 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+14:43:15 [WARNING] :>  
+14:43:15 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+14:43:15 [WARNING] :>  
+14:43:15 [WARNING] :>  This plugin wasn't tested to be 'working'
+14:43:15 [WARNING] :>  with ANY version of BungeeCord (and forks)
+14:43:15 [WARNING] :>  apart from the versions listed below:
+14:43:15 [WARNING] :>  
+14:43:15 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+14:43:15 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+14:43:15 [WARNING] :>  
+14:43:15 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+14:43:15 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+14:43:15 [WARNING] :>  
+14:43:15 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+14:43:15 [WARNING] :>  
+14:43:15 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+14:43:15 [WARNING] :>  
+14:43:15 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+14:43:15 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+14:43:17 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+14:43:17 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+14:43:17 [WARNING] Forced host server pvp is not defined
+14:43:17 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+14:43:17 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:43:17 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:43:17 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:43:17 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:43:17 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:43:17 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:43:17 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+14:43:17 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+14:43:17 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+14:43:17 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+14:43:17 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+14:43:17 [INFO] Listening on /127.0.0.1:25577
+14:43:18 [INFO] [EaglercraftXBungee] Loaded certificate: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+14:45:00 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+14:45:03 [INFO] [EaglercraftXBungee] [/192.168.29.11:34450]: Connected via websocket
+14:45:03 [INFO] [EaglercraftXBungee] [/192.168.29.11:34450]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:45:03 [INFO] [EaglercraftXBungee] [/192.168.29.11:34450]: Logged in as 'EpicTismite_Glog'
+14:45:03 [INFO] [EpicTismite_Glog] -> UpstreamBridge has connected
+14:45:03 [INFO] [EpicTismite_Glog] <-> ServerConnector [lobby] has connected
+14:45:06 [INFO] [EaglercraftXBungee] [/192.168.29.11:49690]: Connected via websocket
+14:45:06 [INFO] [EaglercraftXBungee] [/192.168.29.11:49690]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:45:06 [INFO] [EaglercraftXBungee] [/192.168.29.11:49690]: Logged in as 'MrMoon'
+14:45:06 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:45:06 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:49:28 [INFO] [MrMoon] disconnected with: §f§cProxy lost connection to server.
+14:49:28 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+14:49:28 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+14:49:34 [INFO] [EaglercraftXBungee] [/192.168.102.201:35044]: Connected via websocket
+14:49:34 [INFO] [EaglercraftXBungee] [/192.168.102.201:35044]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:49:34 [INFO] [EaglercraftXBungee] [/192.168.102.201:35044]: Logged in as 'MrMoon'
+14:49:34 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:49:34 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:52:07 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+14:52:07 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+14:52:28 [INFO] [EaglercraftXBungee] [/192.168.102.201:52350]: Connected via websocket
+14:52:28 [INFO] [EaglercraftXBungee] [/192.168.102.201:52350]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:52:28 [INFO] [EaglercraftXBungee] [/192.168.102.201:52350]: Logged in as 'MrMoon'
+14:52:28 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:52:28 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:53:01 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+14:53:01 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+14:53:08 [INFO] [EaglercraftXBungee] [/192.168.102.201:47794]: Connected via websocket
+14:53:08 [INFO] [EaglercraftXBungee] [/192.168.102.201:47794]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:53:08 [INFO] [EaglercraftXBungee] [/192.168.102.201:47794]: Logged in as 'MrMoon'
+14:53:08 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:53:08 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:53:28 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+14:53:28 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+14:56:25 [INFO] [EaglercraftXBungee] [/192.168.102.201:46434]: Connected via websocket
+14:56:25 [INFO] [EaglercraftXBungee] [/192.168.102.201:46434]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:56:25 [INFO] [EaglercraftXBungee] [/192.168.102.201:46434]: Logged in as 'MrMoon'
+14:56:25 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:56:25 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+15:01:49 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:01:49 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+15:02:34 [INFO] [EaglercraftXBungee] [/192.168.102.201:37676]: Connected via websocket
+15:02:34 [INFO] [EaglercraftXBungee] [/192.168.102.201:37676]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+15:02:34 [INFO] [EaglercraftXBungee] [/192.168.102.201:37676]: Logged in as 'MrMoon'
+15:02:34 [INFO] [MrMoon] -> UpstreamBridge has connected
+15:02:34 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+15:04:20 [INFO] [MrMoon] disconnected with: §fTimed out
+15:04:20 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:04:20 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+15:05:41 [INFO] [EaglercraftXBungee] [/192.168.29.11:41756]: Connected via websocket
+15:05:41 [INFO] [EaglercraftXBungee] [/192.168.29.11:41756]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+15:05:41 [INFO] [EaglercraftXBungee] [/192.168.29.11:41756]: Logged in as 'MrMoon'
+15:05:41 [INFO] [MrMoon] -> UpstreamBridge has connected
+15:05:41 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+15:06:40 [INFO] [MrMoon] disconnected with: §f§cProxy lost connection to server.
+15:06:40 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+15:06:40 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:08:51 [INFO] [EaglercraftXBungee] [/192.168.29.11:52048]: Connected via websocket
+15:08:51 [INFO] [EaglercraftXBungee] [/192.168.29.11:52048]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+15:08:52 [INFO] [EaglercraftXBungee] [/192.168.29.11:52048]: Logged in as 'MrMoon'
+15:08:52 [INFO] [MrMoon] -> UpstreamBridge has connected
+15:08:52 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+15:10:06 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:10:06 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+15:10:42 [INFO] [EpicTismite_Glog] -> UpstreamBridge has disconnected
+15:10:42 [INFO] [EpicTismite_Glog] <-> DownstreamBridge <-> [lobby] has disconnected
+15:32:37 [INFO] Closing listener [id: 0x44bd7ce4, L:/127.0.0.1:25577]
+15:32:37 [INFO] Closing pending connections
+15:32:37 [INFO] Disconnecting 0 connections
+15:32:37 [INFO] Disabling plugins
+15:32:37 [INFO] [EaglercraftXBungee] Eaglercraft listener closed: /0.0.0.0:8081
+15:32:37 [INFO] [EaglercraftXBungee] Successfully disconnected from database 'jdbc:sqlite:eaglercraft_skins_cache.db'
+15:32:37 [INFO] [EaglercraftXBungee] Stopping skin cache HTTP client...
+15:32:37 [INFO] Closing IO threads
+15:32:39 [INFO] Thank you and goodbye
+14:44:52 [INFO] Using mbed TLS based native cipher.
+14:44:52 [INFO] Using zlib based native compressor.
+14:44:52 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+14:44:52 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+14:44:52 [INFO] Epoll is working, utilising it!
+14:44:52 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+14:44:52 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+14:44:52 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+14:44:52 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+14:44:52 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+14:44:52 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+14:44:52 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:52 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:52 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:52 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:52 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:52 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:52 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+14:44:52 [WARNING] :>  
+14:44:52 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+14:44:52 [WARNING] :>  
+14:44:52 [WARNING] :>  This plugin wasn't tested to be 'working'
+14:44:52 [WARNING] :>  with ANY version of BungeeCord (and forks)
+14:44:52 [WARNING] :>  apart from the versions listed below:
+14:44:52 [WARNING] :>  
+14:44:52 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+14:44:52 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+14:44:52 [WARNING] :>  
+14:44:52 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+14:44:52 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+14:44:52 [WARNING] :>  
+14:44:52 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+14:44:52 [WARNING] :>  
+14:44:52 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+14:44:52 [WARNING] :>  
+14:44:52 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+14:44:52 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+14:44:53 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+14:44:53 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+14:44:53 [WARNING] Forced host server pvp is not defined
+14:44:53 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+14:44:53 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:53 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:53 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:53 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:53 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:53 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:53 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+14:44:53 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+14:44:53 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+14:44:53 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+14:44:53 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+14:44:53 [INFO] Listening on /127.0.0.1:25577
+14:44:54 [INFO] [EaglercraftXBungee] Loaded certificate: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+14:45:20 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+14:45:21 [INFO] [EaglercraftXBungee] [/192.168.102.201:46046]: Connected via websocket
+14:45:21 [INFO] [EaglercraftXBungee] [/192.168.102.201:46046]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:45:21 [INFO] [EaglercraftXBungee] [/192.168.102.201:46046]: Logged in as 'MrMoon'
+14:45:21 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:45:21 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:47:11 [INFO] [EaglercraftXBungee] [/192.168.29.11:54160]: Connected via websocket
+14:47:11 [INFO] [EaglercraftXBungee] [/192.168.29.11:54160]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:47:11 [INFO] [EaglercraftXBungee] [/192.168.29.11:54160]: Logged in as 'EpicTismite_Glog'
+14:47:11 [INFO] [EpicTismite_Glog] -> UpstreamBridge has connected
+14:47:11 [INFO] [EpicTismite_Glog] <-> ServerConnector [lobby] has connected
+14:48:51 [INFO] [MrMoon] disconnected with: §f§cProxy lost connection to server.
+14:48:51 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+14:48:51 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+14:50:47 [INFO] [EaglercraftXBungee] [/192.168.102.201:58348]: Connected via websocket
+14:50:47 [INFO] [EaglercraftXBungee] [/192.168.102.201:58348]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:50:47 [INFO] [EaglercraftXBungee] [/192.168.102.201:58348]: Logged in as 'MrMoon'
+14:50:47 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:50:47 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:52:17 [INFO] [MrMoon] disconnected with: §f§cProxy lost connection to server.
+14:52:17 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+14:52:17 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:01:23 [INFO] [EaglercraftXBungee] [/192.168.237.74:49998]: Connected via websocket
+15:01:23 [INFO] [EaglercraftXBungee] [/192.168.237.74:49998]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+15:01:23 [INFO] [EaglercraftXBungee] [/192.168.237.74:49998]: Logged in as 'MrMoon'
+15:01:23 [INFO] [MrMoon] -> UpstreamBridge has connected
+15:01:23 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+15:03:33 [INFO] [MrMoon] disconnected with: §f§cProxy lost connection to server.
+15:03:33 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+15:03:33 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:05:50 [INFO] [EaglercraftXBungee] [/192.168.29.11:45898]: Connected via websocket
+15:05:50 [INFO] [EaglercraftXBungee] [/192.168.29.11:45898]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+15:05:50 [INFO] [EaglercraftXBungee] [/192.168.29.11:45898]: Logged in as 'MrMoon'
+15:05:50 [INFO] [MrMoon] -> UpstreamBridge has connected
+15:05:50 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+15:07:09 [INFO] [MrMoon] disconnected with: §f§cProxy lost connection to server.
+15:07:09 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+15:07:09 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:10:09 [INFO] Closing listener [id: 0xe55e6959, L:/127.0.0.1:25577]
+15:10:09 [INFO] Closing pending connections
+15:10:09 [INFO] Disconnecting 1 connections
+15:10:09 [INFO] [EpicTismite_Glog] disconnected with: §f§cThe proxy server is restarting
+15:10:09 [INFO] [EpicTismite_Glog] <-> DownstreamBridge <-> [lobby] has disconnected
+15:10:09 [INFO] [EpicTismite_Glog] -> UpstreamBridge has disconnected
+15:10:10 [INFO] Disabling plugins
+15:10:10 [INFO] [EaglercraftXBungee] Eaglercraft listener closed: /0.0.0.0:8081
+15:10:10 [INFO] [EaglercraftXBungee] Successfully disconnected from database 'jdbc:sqlite:eaglercraft_skins_cache.db'
+15:10:10 [INFO] [EaglercraftXBungee] Stopping skin cache HTTP client...
+15:10:10 [INFO] Closing IO threads
+14:44:36 [INFO] Using mbed TLS based native cipher.
+14:44:36 [INFO] Using zlib based native compressor.
+14:44:36 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.1-SNAPSHOT:7340f1a:1889
+14:44:36 [INFO] Not on Windows, attempting to use enhanced EpollEventLoop
+14:44:36 [INFO] Epoll is working, utilising it!
+14:44:36 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules/cmd_alert.jar, provider=JenkinsModuleSource())
+14:44:36 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules/cmd_find.jar, provider=JenkinsModuleSource())
+14:44:36 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules/cmd_list.jar, provider=JenkinsModuleSource())
+14:44:36 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules/cmd_send.jar, provider=JenkinsModuleSource())
+14:44:36 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules/cmd_server.jar, provider=JenkinsModuleSource())
+14:44:36 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules/reconnect_yaml.jar, provider=JenkinsModuleSource())
+14:44:36 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:36 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:36 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:36 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:36 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:36 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:36 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+14:44:36 [WARNING] :>  
+14:44:36 [WARNING] :>      EAGLERCRAFTXBUNGEE WARNING:
+14:44:36 [WARNING] :>  
+14:44:36 [WARNING] :>  This plugin wasn't tested to be 'working'
+14:44:36 [WARNING] :>  with ANY version of BungeeCord (and forks)
+14:44:36 [WARNING] :>  apart from the versions listed below:
+14:44:36 [WARNING] :>  
+14:44:36 [WARNING] :>  - BungeeCord: 1.21-R0.1-SNAPSHOT:0aa2871:1893
+14:44:36 [WARNING] :>  - https://ci.md-5.net/job/BungeeCord/1893/artifact/bootstrap/target/BungeeCord.jar
+14:44:36 [WARNING] :>  
+14:44:36 [WARNING] :>  - Waterfall: 1.21-R0.1-SNAPSHOT:9ab9e2b:582
+14:44:36 [WARNING] :>  - https://api.papermc.io/v2/projects/waterfall/versions/1.21/builds/582/downloads/waterfall-1.21-582.jar
+14:44:36 [WARNING] :>  
+14:44:36 [WARNING] :>  This is not a Bukkit/Spigot plugin!
+14:44:36 [WARNING] :>  
+14:44:36 [WARNING] :>  Use "-Deaglerxbungee.stfu=true" to hide
+14:44:36 [WARNING] :>  
+14:44:36 [WARNING] :>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>:>
+14:44:36 [INFO] [EaglercraftXBungee] Loading vanilla profile: lax1dude
+14:44:37 [INFO] [EaglercraftXBungee] Loaded vanilla profile: lax1dude
+14:44:37 [INFO] Loaded plugin EaglercraftXBungee version 1.3.6 by lax1dude
+14:44:37 [WARNING] Forced host server pvp is not defined
+14:44:37 [WARNING] MinecraftForge support is currently unmaintained and may have unresolved issues. Please use at your own risk.
+14:44:37 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:37 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:37 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:37 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:37 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:37 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.1-SNAPSHOT:7340f1a:1889 by SpigotMC
+14:44:37 [SEVERE] [EaglercraftXBungee] Online mode is set to false! Authentication system has been disabled
+14:44:37 [INFO] [EaglercraftXBungee] Eaglercraft is listening on: /0.0.0.0:8081
+14:44:37 [INFO] [EaglercraftXBungee] Connected to database: jdbc:sqlite:eaglercraft_skins_cache.db
+14:44:37 [INFO] [EaglercraftXBungee] Voice chat disabled, add "allow_voice: true" to your listeners to enable
+14:44:37 [INFO] Enabled plugin EaglercraftXBungee version 1.3.6 by lax1dude
+14:44:37 [INFO] Listening on /127.0.0.1:25577
+14:44:38 [INFO] [EaglercraftXBungee] Loaded certificate: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/plugins/EaglercraftXBungee/eagcert/$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+14:45:53 [WARNING] [EaglercraftXBungee] Server icon is not a file: /workspace/Eaglercraft-1.12-Server-Hosting/bungee/IMG_1027.png
+14:45:55 [INFO] [EaglercraftXBungee] [/192.168.237.74:48946]: Connected via websocket
+14:45:55 [INFO] [EaglercraftXBungee] [/192.168.237.74:48946]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:45:55 [INFO] [EaglercraftXBungee] [/192.168.237.74:48946]: Logged in as 'MrMoon'
+14:45:55 [INFO] [MrMoon] -> UpstreamBridge has connected
+14:45:55 [INFO] [MrMoon] <-> ServerConnector [lobby] has connected
+14:46:52 [INFO] [EaglercraftXBungee] [/192.168.237.74:46778]: Connected via websocket
+14:46:52 [INFO] [EaglercraftXBungee] [/192.168.237.74:46778]: Origin header is https://8081-thewondertw-eaglercraft-1b6haoxgyx0.ws-us121.gitpod.io
+14:46:52 [INFO] [EaglercraftXBungee] [/192.168.237.74:46778]: Logged in as 'EpicTismite_Glog'
+14:46:52 [INFO] [EpicTismite_Glog] -> UpstreamBridge has connected
+14:46:52 [INFO] [EpicTismite_Glog] <-> ServerConnector [lobby] has connected
+15:09:50 [INFO] [MrMoon] -> UpstreamBridge has disconnected
+15:09:50 [INFO] [MrMoon] <-> DownstreamBridge <-> [lobby] has disconnected
+15:10:17 [INFO] Closing listener [id: 0x600aead9, L:/127.0.0.1:25577]
+15:10:17 [INFO] Closing pending connections
+15:10:17 [INFO] Disconnecting 1 connections
+15:10:17 [INFO] [EpicTismite_Glog] disconnected with: §f§cThe proxy server is restarting
+15:10:17 [INFO] [EpicTismite_Glog] <-> DownstreamBridge <-> [lobby] has disconnected
+15:10:17 [INFO] [EpicTismite_Glog] -> UpstreamBridge has disconnected
+15:10:17 [INFO] Disabling plugins
+15:10:17 [INFO] [EaglercraftXBungee] Eaglercraft listener closed: /0.0.0.0:8081
+15:10:17 [INFO] [EaglercraftXBungee] Successfully disconnected from database 'jdbc:sqlite:eaglercraft_skins_cache.db'
+15:10:17 [INFO] [EaglercraftXBungee] Stopping skin cache HTTP client...
+15:10:17 [INFO] Closing IO threads
