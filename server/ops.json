@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "uuid": "8a228fe2-9cfa-3d41-ab65-f0c166787c1b",
+    "name": "MrMoon",
+    "level": 4,
+    "bypassesPlayerLimit": true
+  },
+  {
+    "uuid": "7e75d456-41dd-3202-a7e4-66169586c78a",
+    "name": "EpicTismite_Glog",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]

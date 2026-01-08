@@ -1,181 +1,129 @@
-[14:44:28] [Server thread/INFO]: Starting minecraft server version 1.12.2
-[14:44:28] [Server thread/INFO]: Loading properties
-[14:44:28] [Server thread/INFO]: Default game type: CREATIVE
-[14:44:28] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
-[14:44:28] [Server thread/WARN]: Failed to load operators list: 
-java.lang.NullPointerException: null
-	at net.minecraft.server.v1_12_R1.JsonList.load(JsonList.java:210) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.DedicatedPlayerList.B(SourceFile:107) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.DedicatedPlayerList.<init>(SourceFile:29) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.DedicatedServer.init(DedicatedServer.java:195) ~[patched_1.12.2.jar:git-Paper-1620]
-	at net.minecraft.server.v1_12_R1.MinecraftServer.run(MinecraftServer.java:616) ~[patched_1.12.2.jar:git-Paper-1620]
-	at java.lang.Thread.run(Thread.java:829) [?:?]
-[14:44:28] [Server thread/INFO]: Debug logging is disabled
-[14:44:28] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[14:44:28] [Server thread/INFO]: Using 4 threads for Netty based IO
-[14:44:28] [Server thread/INFO]: Generating keypair
-[14:44:28] [Server thread/INFO]: Starting Minecraft server on *:25565
-[14:44:28] [Server thread/INFO]: Using epoll channel type
-[14:44:29] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[14:44:29] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[14:44:29] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[14:44:29] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
-[14:44:29] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[14:44:29] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
-[14:44:29] [Server thread/INFO]: Preparing level "world"
-[14:44:29] [Server thread/INFO]: -------- World Settings For [world] --------
-[14:44:29] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Cane Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Melon Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Vine Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[14:44:29] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[14:44:29] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[14:44:29] [Server thread/INFO]: Random Lighting Updates: false
-[14:44:29] [Server thread/INFO]: Structure Info Saving: true
-[14:44:29] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[14:44:29] [Server thread/INFO]: Max TNT Explosions: 100
-[14:44:29] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[14:44:29] [Server thread/INFO]: Mob Spawn Range: 4
-[14:44:29] [Server thread/INFO]: View Distance: 5
-[14:44:29] [Server thread/INFO]: Item Despawn Rate: 6000
-[14:44:29] [Server thread/INFO]: Item Merge Radius: 2.5
-[14:44:29] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[14:44:29] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[14:44:29] [Server thread/INFO]: Experience Merge Radius: 3.0
-[14:44:29] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[14:44:29] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[14:44:29] [Server thread/INFO]: -------- World Settings For [world_nether] --------
-[14:44:29] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Cane Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Melon Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Vine Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[14:44:29] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[14:44:29] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[14:44:29] [Server thread/INFO]: Random Lighting Updates: false
-[14:44:29] [Server thread/INFO]: Structure Info Saving: true
-[14:44:29] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[14:44:29] [Server thread/INFO]: Max TNT Explosions: 100
-[14:44:29] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[14:44:29] [Server thread/INFO]: Mob Spawn Range: 4
-[14:44:29] [Server thread/INFO]: View Distance: 5
-[14:44:29] [Server thread/INFO]: Item Despawn Rate: 6000
-[14:44:29] [Server thread/INFO]: Item Merge Radius: 2.5
-[14:44:29] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[14:44:29] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[14:44:29] [Server thread/INFO]: Experience Merge Radius: 3.0
-[14:44:29] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[14:44:29] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[14:44:29] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
-[14:44:29] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Cane Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Melon Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Vine Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[14:44:29] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
-[14:44:29] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[14:44:29] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[14:44:29] [Server thread/INFO]: Random Lighting Updates: false
-[14:44:29] [Server thread/INFO]: Structure Info Saving: true
-[14:44:29] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
-[14:44:29] [Server thread/INFO]: Max TNT Explosions: 100
-[14:44:29] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[14:44:29] [Server thread/INFO]: Mob Spawn Range: 4
-[14:44:29] [Server thread/INFO]: View Distance: 5
-[14:44:29] [Server thread/INFO]: Item Despawn Rate: 6000
-[14:44:29] [Server thread/INFO]: Item Merge Radius: 2.5
-[14:44:29] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[14:44:29] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[14:44:29] [Server thread/INFO]: Experience Merge Radius: 3.0
-[14:44:29] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[14:44:29] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[14:44:29] [Server thread/INFO]: Preparing start region for level 0 (Seed: 5056138462807828647)
-[14:44:30] [Server thread/INFO]: Preparing start region for level 1 (Seed: 5056138462807828647)
-[14:44:30] [Server thread/INFO]: Preparing start region for level 2 (Seed: 5056138462807828647)
-[14:44:30] [Server thread/INFO]: Done (1.494s)! For help, type "help" or "?"
-[14:44:30] [Server thread/INFO]: Timings Reset
-[14:44:43] [Server thread/INFO]: Unknown command. Type "/help" for help.
-[14:44:45] [Server thread/INFO]: Unknown command. Type "/help" for help.
-[14:44:48] [Server thread/INFO]: Unknown command. Type "/help" for help.
-[14:44:49] [Server thread/INFO]: Usage: /op <player>
-[14:44:53] [Server thread/INFO]: Unknown command. Type "/help" for help.
-[14:45:55] [User Authenticator #1/INFO]: UUID of player MrMoon is 8a228fe2-9cfa-3d41-ab65-f0c166787c1b
-[14:45:55] [Server thread/INFO]: MrMoon[/127.0.0.1:42974] logged in with entity id 56 at ([world]2238.227740749646, 71.0, -681.6961452515909)
-[14:45:59] [Server thread/INFO]: MrMoon issued server command: /help
-[14:46:05] [Server thread/INFO]: MrMoon issued server command: /help n
-[14:46:08] [Server thread/INFO]: MrMoon issued server command: /help [n]
-[14:46:11] [Server thread/INFO]: MrMoon issued server command: /help 2
-[14:46:14] [Server thread/INFO]: MrMoon issued server command: /version
-[14:46:15] [Thread-4/WARN]: java.io.FileNotFoundException: https://papermc.io/ci/job/Paper/lastSuccessfulBuild/buildNumber
-[14:46:15] [Thread-4/WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:1974)
-[14:46:15] [Thread-4/WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1564)
-[14:46:15] [Thread-4/WARN]: 	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:250)
-[14:46:15] [Thread-4/WARN]: 	at java.base/java.net.URL.openStream(URL.java:1165)
-[14:46:15] [Thread-4/WARN]: 	at com.google.common.io.Resources$UrlByteSource.openStream(Resources.java:72)
-[14:46:15] [Thread-4/WARN]: 	at com.google.common.io.ByteSource$AsCharSource.openStream(ByteSource.java:456)
-[14:46:15] [Thread-4/WARN]: 	at com.google.common.io.CharSource.openBufferedStream(CharSource.java:107)
-[14:46:15] [Thread-4/WARN]: 	at org.bukkit.command.defaults.VersionCommand.getFromJenkins(VersionCommand.java:293)
-[14:46:15] [Thread-4/WARN]: 	at org.bukkit.command.defaults.VersionCommand.getDistance(VersionCommand.java:266)
-[14:46:15] [Thread-4/WARN]: 	at org.bukkit.command.defaults.VersionCommand.obtainVersion(VersionCommand.java:214)
-[14:46:15] [Thread-4/WARN]: 	at org.bukkit.command.defaults.VersionCommand.access$000(VersionCommand.java:37)
-[14:46:15] [Thread-4/WARN]: 	at org.bukkit.command.defaults.VersionCommand$1.run(VersionCommand.java:199)
-[14:46:15] [Thread-4/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:829)
-[14:46:52] [User Authenticator #1/INFO]: UUID of player EpicTismite_Glog is 7e75d456-41dd-3202-a7e4-66169586c78a
-[14:46:52] [Server thread/INFO]: EpicTismite_Glog[/127.0.0.1:36642] logged in with entity id 195 at ([world]2182.726096116021, 81.0, -701.6939287031305)
-[14:46:57] [Async Chat Thread - #0/INFO]: <MrMoon> hello epic tsmite glog
-[14:47:00] [Async Chat Thread - #0/INFO]: <EpicTismite_Glog> yes
-[14:47:52] [Async Chat Thread - #0/INFO]: <MrMoon> im hitting 200 FPS when i have chunk load distance to 2
-[14:47:55] [Async Chat Thread - #0/INFO]: <MrMoon> on a chromebook
-[14:48:02] [Async Chat Thread - #0/INFO]: <EpicTismite_Glog> same fr
-[14:49:03] [Async Chat Thread - #1/INFO]: <MrMoon> im probably actually gonna play today
-[14:49:10] [Async Chat Thread - #1/INFO]: <EpicTismite_Glog> Horray
-[14:49:23] [Async Chat Thread - #1/INFO]: <MrMoon> cuz sans is too hard
-[14:49:30] [Async Chat Thread - #1/INFO]: <EpicTismite_Glog> true
-[14:50:15] [Async Chat Thread - #1/INFO]: <MrMoon> are those stairs
-[14:50:21] [Async Chat Thread - #1/INFO]: <EpicTismite_Glog> Yes
-[14:51:40] [Async Chat Thread - #2/INFO]: <MrMoon> 3d squelton
-[14:51:50] [Async Chat Thread - #2/INFO]: <EpicTismite_Glog> Yes indeed
-[14:53:01] [Async Chat Thread - #3/INFO]: <MrMoon> RIP the flower
-[14:53:06] [Async Chat Thread - #3/INFO]: <EpicTismite_Glog> rip
-[14:54:35] [Async Chat Thread - #4/INFO]: <EpicTismite_Glog> Very epic
-[14:55:13] [Async Chat Thread - #4/INFO]: <MrMoon> hopefully these worlds are playable inside a normal java edition of minecraft
-[14:55:20] [Async Chat Thread - #4/INFO]: <EpicTismite_Glog> Yes
-[14:55:27] [Async Chat Thread - #4/INFO]: <MrMoon> also my time is running out with the web server so i may have to export the world and reload it
-[14:55:35] [Async Chat Thread - #4/INFO]: <EpicTismite_Glog> mhmm
-[14:56:09] [Async Chat Thread - #4/INFO]: <MrMoon> i need to find a way to constantly host it on my computer
-[14:56:18] [Async Chat Thread - #4/INFO]: <EpicTismite_Glog> yes
-[14:58:57] [Async Chat Thread - #5/INFO]: <MrMoon> lyndon
-[14:58:59] [Async Chat Thread - #5/INFO]: <MrMoon> you ain't my barber
-[14:59:07] [Async Chat Thread - #5/INFO]: <EpicTismite_Glog> Yes that's true
-[14:59:20] [Async Chat Thread - #5/INFO]: <MrMoon> look up there's sommething there
-[14:59:28] [Async Chat Thread - #5/INFO]: <MrMoon> it says gullible on the ceiling
-[14:59:42] [Async Chat Thread - #5/INFO]: <EpicTismite_Glog> Wait... no it freaking doesn't... There was nothing there...
-[14:59:45] [Async Chat Thread - #5/INFO]: <MrMoon> I hope you randomly explode.
-[14:59:54] [Async Chat Thread - #5/INFO]: <EpicTismite_Glog> Spontanious Combustion
-[15:07:49] [Async Chat Thread - #6/INFO]: <MrMoon> jajaajajajja
-[15:07:59] [Async Chat Thread - #6/INFO]: <EpicTismite_Glog> mhm
-[15:08:04] [Async Chat Thread - #6/INFO]: <MrMoon> jajajajajaja
-[15:08:16] [Async Chat Thread - #6/INFO]: <MrMoon> lyndon wherea re you
-[15:08:22] [Async Chat Thread - #6/INFO]: <EpicTismite_Glog> right behind you
-[15:09:49] [Async Chat Thread - #7/INFO]: <MrMoon> Goodbye.
-[15:09:50] [Server thread/INFO]: MrMoon lost connection: Disconnected
-[15:09:50] [Server thread/INFO]: MrMoon left the game
-[15:09:53] [Async Chat Thread - #7/INFO]: <EpicTismite_Glog> aw ok
+[15:41:43] [Server thread/INFO]: Starting minecraft server version 1.12.2
+[15:41:43] [Server thread/INFO]: Loading properties
+[15:41:43] [Server thread/INFO]: Default game type: CREATIVE
+[15:41:44] [Server thread/INFO]: This server is running Paper version git-Paper-1620 (MC: 1.12.2) (Implementing API version 1.12.2-R0.1-SNAPSHOT)
+[15:41:44] [Server thread/INFO]: Debug logging is disabled
+[15:41:44] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[15:41:44] [Server thread/INFO]: Using 4 threads for Netty based IO
+[15:41:44] [Server thread/INFO]: Generating keypair
+[15:41:44] [Server thread/INFO]: Starting Minecraft server on *:25565
+[15:41:44] [Server thread/INFO]: Using epoll channel type
+[15:41:45] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[15:41:45] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:41:45] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[15:41:45] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[15:41:45] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:41:45] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[15:41:45] [Server thread/INFO]: Preparing level "world"
+[15:41:45] [Server thread/INFO]: -------- World Settings For [world] --------
+[15:41:45] [Server thread/INFO]: Mob Spawn Range: 4
+[15:41:45] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Cane Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Melon Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Vine Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[15:41:45] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[15:41:45] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[15:41:45] [Server thread/INFO]: Random Lighting Updates: false
+[15:41:45] [Server thread/INFO]: Structure Info Saving: true
+[15:41:45] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[15:41:45] [Server thread/INFO]: Max TNT Explosions: 100
+[15:41:45] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[15:41:45] [Server thread/INFO]: View Distance: 5
+[15:41:45] [Server thread/INFO]: Item Despawn Rate: 6000
+[15:41:45] [Server thread/INFO]: Item Merge Radius: 2.5
+[15:41:45] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[15:41:45] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[15:41:45] [Server thread/INFO]: Experience Merge Radius: 3.0
+[15:41:45] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[15:41:45] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[15:41:45] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[15:41:45] [Server thread/INFO]: Mob Spawn Range: 4
+[15:41:45] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Cane Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Melon Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Vine Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[15:41:45] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[15:41:45] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[15:41:45] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[15:41:45] [Server thread/INFO]: Random Lighting Updates: false
+[15:41:45] [Server thread/INFO]: Structure Info Saving: true
+[15:41:45] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[15:41:45] [Server thread/INFO]: Max TNT Explosions: 100
+[15:41:45] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[15:41:45] [Server thread/INFO]: View Distance: 5
+[15:41:45] [Server thread/INFO]: Item Despawn Rate: 6000
+[15:41:45] [Server thread/INFO]: Item Merge Radius: 2.5
+[15:41:45] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[15:41:45] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[15:41:45] [Server thread/INFO]: Experience Merge Radius: 3.0
+[15:41:45] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[15:41:45] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[15:41:46] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[15:41:46] [Server thread/INFO]: Mob Spawn Range: 4
+[15:41:46] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[15:41:46] [Server thread/INFO]: Cane Growth Modifier: 100%
+[15:41:46] [Server thread/INFO]: Melon Growth Modifier: 100%
+[15:41:46] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[15:41:46] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[15:41:46] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[15:41:46] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[15:41:46] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[15:41:46] [Server thread/INFO]: Vine Growth Modifier: 100%
+[15:41:46] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[15:41:46] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16 / Tiv true
+[15:41:46] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[15:41:46] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[15:41:46] [Server thread/INFO]: Random Lighting Updates: false
+[15:41:46] [Server thread/INFO]: Structure Info Saving: true
+[15:41:46] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617 Monument: 10387313 Slime: 987234911
+[15:41:46] [Server thread/INFO]: Max TNT Explosions: 100
+[15:41:46] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[15:41:46] [Server thread/INFO]: View Distance: 5
+[15:41:46] [Server thread/INFO]: Item Despawn Rate: 6000
+[15:41:46] [Server thread/INFO]: Item Merge Radius: 2.5
+[15:41:46] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[15:41:46] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[15:41:46] [Server thread/INFO]: Experience Merge Radius: 3.0
+[15:41:46] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[15:41:46] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[15:41:46] [Server thread/INFO]: Preparing start region for level 0 (Seed: 5056138462807828647)
+[15:41:47] [Server thread/INFO]: Preparing spawn area: 9%
+[15:41:47] [Server thread/INFO]: Preparing start region for level 1 (Seed: 5056138462807828647)
+[15:41:47] [Server thread/INFO]: Preparing start region for level 2 (Seed: 5056138462807828647)
+[15:41:47] [Server thread/INFO]: Done (2.559s)! For help, type "help" or "?"
+[15:41:47] [Server thread/INFO]: Timings Reset
+[15:42:59] [User Authenticator #1/INFO]: UUID of player MrMoon is 8a228fe2-9cfa-3d41-ab65-f0c166787c1b
+[15:42:59] [Server thread/INFO]: MrMoon[/0:0:0:0:0:0:0:1%0:43384] logged in with entity id 56 at ([world]2193.8661139860587, 100.42028986878957, -666.643046609485)
+[15:44:18] [Server thread/INFO]: MrMoon lost connection: Timed out
+[15:44:18] [Server thread/INFO]: MrMoon left the game
+[15:44:46] [User Authenticator #2/INFO]: UUID of player EpicTismite_Glog is 7e75d456-41dd-3202-a7e4-66169586c78a
+[15:44:46] [Server thread/INFO]: EpicTismite_Glog[/0:0:0:0:0:0:0:1%0:42188] logged in with entity id 173 at ([world]2240.4477816581502, 70.0, -682.9624292661028)
+[15:45:04] [User Authenticator #2/INFO]: UUID of player MrMoon is 8a228fe2-9cfa-3d41-ab65-f0c166787c1b
+[15:45:04] [Server thread/INFO]: MrMoon[/0:0:0:0:0:0:0:1%0:41712] logged in with entity id 690 at ([world]2193.8661139860587, 100.42028986878957, -666.643046609485)
+[15:45:28] [Server thread/INFO]: MrMoon issued server command: /tp MrMoon EpicTismite_Glog
+[15:45:28] [Server thread/INFO]: [MrMoon: Teleported MrMoon to EpicTismite_Glog]
+[15:51:25] [Server thread/INFO]: MrMoon issued server command: /time set day
+[15:51:25] [Server thread/INFO]: [MrMoon: Set the time to 1000]
+[16:02:22] [Server thread/INFO]: MrMoon issued server command: /time set day
+[16:02:22] [Server thread/INFO]: [MrMoon: Set the time to 1000]
+[16:02:36] [Server thread/INFO]: MrMoon issued server command: /effect EpicTismite_Glog minecraft:night_vision 100000 255 true
+[16:02:36] [Server thread/INFO]: [MrMoon: Given Night Vision (ID 16) * 255 to EpicTismite_Glog for 100000 seconds]
+[16:08:52] [Server thread/INFO]: MrMoon issued server command: /gamerule difficulty 0
+[16:08:52] [Server thread/INFO]: [MrMoon: Game rule difficulty has been updated to 0]
+[16:09:25] [Server thread/INFO]: MrMoon lost connection: Disconnected
+[16:09:25] [Server thread/INFO]: MrMoon left the game
+[16:09:49] [Server thread/INFO]: EpicTismite_Glog lost connection: Disconnected
+[16:09:49] [Server thread/INFO]: EpicTismite_Glog left the game
